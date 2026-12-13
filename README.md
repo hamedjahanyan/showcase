@@ -49,9 +49,8 @@ and `sitemap.xml` to the new origin.
 
 ## Before publishing, change these
 
-- **Contact address**: currently `hello@rekabi-app.ir` (a real, verified inbox).
-  Swap to a Navan IT Group mailbox when one exists. Find/replace in `index.html`
-  and `rekabi/index.html`.
+- **Contact address**: currently `hamed.jahanyan@gmail.com`. Swap to a Navan IT Group
+  mailbox when one exists. Find/replace in `index.html` and `rekabi/index.html`.
 - **Canonical / sitemap / robots URLs**: currently assume
   `https://hamedjahanyan.github.io/showcase/`. Update after the repo name or domain
   is final.
