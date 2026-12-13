@@ -1,73 +1,58 @@
-# Navan IT Group, showcase
+<div align="center">
 
-Public marketing site for Navan IT Group's products, served with **GitHub Pages**.
-It holds **only** static marketing files. No product source code, no secrets.
-Product code stays in its own private repos (`daily-life-helper`, `pii`, `carai`, ...).
+# Navan IT Group
 
-## Why a separate public repo
+### AI products that ship, not slideware.
 
-GitHub Pages from a private repo needs GitHub Pro/Team, and a private repo's README
-is not visible to outsiders. A dedicated public repo gives a public B2B storefront
-for free while the code stays private.
+We design, build and run AI products for real users. Not prototypes. Not a demo reel. Working software, with real people on the other side of it.
 
-## Structure
+**[Visit our site](https://hamedjahanyan.github.io/showcase/)** &nbsp;·&nbsp; **[Talk to us](mailto:hamed.jahanyan@gmail.com)**
 
-```
-.
-├─ index.html                 Navan IT Group home (product index)
-├─ rekabi/index.html          Rekabi B2B intro (the first deep page)
-├─ assets/
-│  ├─ css/tokens.css          design tokens (warm paper + teal + terracotta)
-│  ├─ css/site.css            shared layout / components
-│  └─ img/                    logos + product imagery
-├─ 404.html · robots.txt · sitemap.xml
-└─ .github/workflows/pages.yml  build + deploy to Pages
-```
+</div>
 
-## Deploy (first time)
+---
 
-```bash
-# from this folder
-git init -b main
-git add .
-git commit -m "Navan showcase: Rekabi B2B intro"
-gh repo create hamedjahanyan/showcase --public --source . --remote origin --push
-# then: Repo > Settings > Pages > Source = "GitHub Actions"
-# every push to main redeploys automatically
-```
+## What we do
 
-Site URL: `https://hamedjahanyan.github.io/showcase/`
+Navan IT Group is a small product studio. We take an idea from whiteboard to a live product, and we keep it running. Our work sits where applied AI meets real consumer and business needs.
 
-If you would rather have a clean root URL, rename the repo to
-`hamedjahanyan.github.io` (then the site is `https://hamedjahanyan.github.io/`).
+- **Vision and image intelligence.** Garment segmentation, background removal, fabric reconstruction and automatic outfit composition, shipped in a live product.
+- **Applied AI and cost-aware routing.** Every task goes to the cheapest model that does it well, with self-hosted inference where privacy or cost matters.
+- **Consumer product engineering.** Web, Android and progressive web apps, built RTL-first and localized into six languages.
+- **Data pipelines and analytics.** Market, pricing and content data, turned into explainable signals instead of black boxes.
 
-## Custom domain (optional)
+## Products
 
-Add a `CNAME` file with your domain (e.g. `studio.example.com`) and point a DNS
-`CNAME` record at `hamedjahanyan.github.io`. Update `canonical`, `og:url`, `robots.txt`
-and `sitemap.xml` to the new origin.
+### Rekabi (رکابی) · Live
+An AI wardrobe and outfit planner. Photograph your clothes and get a fresh, weather-aware look every day from the wardrobe you already own. Its vision and composition engine is now available to business: e-commerce cataloguing, virtual styling, and marketplace listing automation.
 
-## Before publishing, change these
+- Live app: [rekabi-app.ir](https://rekabi-app.ir)
+- For business: [Rekabi for business](https://hamedjahanyan.github.io/showcase/rekabi/)
 
-- **Contact address**: currently `hamed.jahanyan@gmail.com`. Swap to a Navan IT Group
-  mailbox when one exists. Find/replace in `index.html` and `rekabi/index.html`.
-- **Canonical / sitemap / robots URLs**: currently assume
-  `https://hamedjahanyan.github.io/showcase/`. Update after the repo name or domain
-  is final.
+### Gojeh (گوجه) · Live
+A cooking assistant that works from what you already have. Snap your pantry and get recipes, weekly meal plans and diet tracking, backed by a large structured Farsi culinary dataset.
 
-## Adding the next product page
+- Live app: [gojeh-app.ir](https://gojeh-app.ir)
 
-1. Copy `rekabi/index.html` to `<product>/index.html`.
-2. Keep the header/footer. Swap the hero, capability, use-case and proof sections.
-3. Add a card for it in the root `index.html` product grid.
-4. Add `<product>/` to `sitemap.xml`.
+### Echo (گمان) · Live
+Voice-first life capture. Say anything and Echo organizes it into diary, plans, done and reminders, then surfaces the patterns you could not see yourself.
 
-## Asset provenance
+- Live app: [goman-app.ir](https://goman-app.ir)
 
-- `assets/img/rekabi-icon.svg`: the Rekabi "Spark" app mark (teal hanger + terracotta sparkle).
-- `assets/img/garment-sweatshirt.png`, `garment-pants.png`: real clean cutouts from the Rekabi pipeline.
-- `assets/img/composer-before-after.png`: the composer proof (letterboxed bands vs composed flat-lay).
+### PII · Private
+Personal Investment Intelligence: an Iran-market investment engine. It ingests exchange, FX, gold and crypto data, derives explainable signals, and turns them into proposals a human approves. It never trades on its own.
 
-## Copy rules
+## Work with us
 
-No em-dashes anywhere in copy. Use periods, semicolons, colons or parentheses.
+We work in three ways: integrate our engine through an API, embed a white-label module in your product, or bring us a specific vision or data problem and we scope, build and hand it over.
+
+Whether you want to license a capability we already run, or build a new AI product from scratch, we would like to hear what you are working on.
+
+## Contact
+
+**Email:** [hamed.jahanyan@gmail.com](mailto:hamed.jahanyan@gmail.com)
+**Site:** [hamedjahanyan.github.io/showcase](https://hamedjahanyan.github.io/showcase/)
+
+---
+
+<sub>Maintainers: build, deploy and asset notes live in [MAINTAINING.md](MAINTAINING.md).</sub>
